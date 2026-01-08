@@ -1,0 +1,409 @@
+/* colors 
+Dark brown: #3B2F2F
+Sand beige: #F5DEB3
+Off black: #0F0F11
+Blue saber: #00A6FF
+Red saber: #FF0000
+White: */
+
+/* Font titles (audiowide)*/
+.audiowide-regular {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Font text (exo 2) */
+.exo-2-regular {
+  font-family: "Exo 2", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200; /* 100-900*/
+  font-style: normal;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+
+section, main, footer {
+  padding-left: 1.2em;
+  padding-right: 1.2em;
+}
+
+h1, h2, h3{
+  font-family: "Audiowide", sans-serif;
+  color: #3B2F2F;
+}
+
+h1{
+  font-size: 1.8em;
+  text-align: center;
+}
+
+h2{
+  font-size: 1.2em;
+}
+
+h3{
+  text-align: center;
+  color: #3B2F2F;
+}
+
+p {
+  font-family: "Exo 2", sans-serif;
+}
+
+li{
+  font-family: "Exo 2", sans-serif;
+}
+.blue{
+  color: #00A6FF;
+  font-weight: bolder;
+  text-align: center;
+}
+
+.red{
+  color: #FF0000;
+  font-weight: bolder;
+  text-align: center;
+  padding-bottom: 2em;
+}
+
+nav{
+  text-align: center;
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-optical-sizing: auto;
+  background-color: #3B2F2F;
+  color: #F5DEB3;
+  padding-bottom: 0.5em;
+  
+}
+
+nav a{
+  text-decoration: none;
+  color: #F5DEB3;
+  display: inline-block;
+  flex-direction: row;
+  justify-content: space-between; 
+  align-items: center;
+  padding-left: 1em;
+  padding-right: 1em;
+  padding-top: 1em;
+}
+
+nav img{
+  height: 4em;
+}
+
+.btn{
+  font-family: "Audiowide", sans-serif;
+  text-decoration: none;
+  background-color: #F5DEB3;
+  color: #3B2F2F;
+  padding-left: 1em;
+  padding-right: 1em;
+  padding-top: 0.7em;
+  padding-bottom: 0.7em;
+  border-radius: 25px;
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.btn:hover {
+  box-shadow: 0 0 10px #00A6FF, 0 0 10px #00A6FF;
+
+}
+
+.place-up-btn {
+  position: fixed;      
+  bottom: 25px;        
+  right: 25px;        
+  background-color: #5a2c00;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;   
+  display: inline-block;
+  font-size: 16px;
+  z-index: 1000; 
+}
+
+.up-btn {
+  display: inline-block;
+  width: 60px;
+  height: 60px;
+  background-color: #5a2c00;
+  color: white;
+  text-align: center;
+  font-size: 50px;
+  line-height: 60px;      
+  border-radius: 50%;     
+  text-decoration: none;
+}
+
+.up-btn:hover {
+  box-shadow: 0 0 20px #00A6FF, 0 0 40px #00A6FF;
+  text-shadow: 0 0 10px #00A6FF;
+}
+
+/* HOME MOBILE*/
+.hero {
+  background-image: url('/Images/Backgroundimage.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero h1{
+  color: #F5DEB3;
+}
+
+main {
+  margin-top: 2em; 
+}
+
+.drawing { 
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro {
+  text-align: center;
+  display: flex;
+  align-items: stretch;
+  gap: 0em;
+  padding-bottom: 2em;
+  padding-top: 2em;
+  margin: auto;
+}
+
+.app{
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  gap: 1em;
+  padding-left: 1em;
+}
+
+.app-home img{
+  width: 47%;
+  padding-left: 1em;
+}
+
+footer {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  background-color: #3B2F2F;
+  color: #F5DEB3;
+  padding-top: 1.5em;
+  padding-bottom: 1em;
+}
+
+footer a{
+  text-decoration: none;
+  color: #F5DEB3;
+  
+}
+
+.stores {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 10em;
+  gap: 0.7em;
+  padding-top: 1.5em;
+  margin: 0 auto;
+}
+
+
+
+/* HOME DESKTOP*/
+@media (min-width: 1000px) {
+  section, main, footer {
+   padding-left: 2.7em;
+   padding-right: 2.7em;
+  }
+  
+  .hero {
+    padding: 0;
+    margin: 0;
+    height: 100%;              
+    background-size: cover;       
+    background-position: center;
+    padding: 0;                     
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .hero h1{  
+    font-size: 2.4em;
+  }
+  
+  h2{
+    font-size: 2em;
+  }
+
+  p{
+    font-size: 1.1em;;
+  }
+
+  .intro {
+    display: flex;
+    align-items: center;
+    gap: 4em;
+  }
+
+  .app{
+    width: 17%;
+    padding-left: 20em;
+  }
+}
+
+/* FEATURES */
+.empty{
+  margin-bottom: 11em;
+}
+
+@media (min-width: 1000px) {
+  .empty{
+    margin-bottom: 16em;
+  }
+}
+
+
+
+/* PREMIUM/PRO */
+.PremiumInfo {
+  margin-top: 2em;
+}
+
+.price{
+  text-align: center;
+  margin-bottom: 2em;
+  margin-top: -1.5em;
+}
+
+.stories-sfx{
+  margin-top: 1em;
+  margin-bottom: 2em;
+}
+
+.mockup{
+  width: 47%;
+  margin-top: 1em;
+  margin-bottom: 2em;
+}
+
+.mockup,
+.stories-sfx {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.center{
+  border-bottom: 2px solid #3B2F2F;
+}
+
+
+
+/* PREMIUM/PRO DESKTOP */
+@media (min-width: 1000px) {
+  .center{
+    text-align: center;
+  }
+  
+  .premium-card {
+    display: flex;
+    align-items: center;    
+    gap: 3em;               
+    justify-content: space-between;
+  }
+
+  .premium-text h2 {
+    font-size: 2em;          
+    margin-bottom: 0.5em;
+  }
+
+  .premium-text p {
+    font-size: 1.1em;
+    line-height: 1.6;
+  }
+
+  .premium-image {
+    flex: 0 0 400px;      
+  }
+
+  .premium-image img {
+    width: 100%;             
+    height: auto;
+    display: block;
+  }
+
+  .feature-card {
+    display: flex;
+    align-items: flex-start; 
+    gap: 3em;                
+    justify-content: space-between;
+  }
+
+  .feature-text h2 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+  }
+
+  .feature-text ul {
+    font-size: 1.1em;
+    line-height: 1.6;
+  }
+
+  .feature-image {
+    flex: 0 0 400px;       
+  }
+
+  .feature-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+/* CONTACT */
+.locatie {
+ width: 60%;
+}
+
+
+/* FAQ*/
+.answer {
+  background-color: #F5DEB3;
+  margin-bottom: 2.5em;
+  padding: 1em;
+  border-radius: 25px;
+}
+
+@media (min-width: 1000px) {
+  .answer h3{
+   text-align: left;
+  }
+
+  .answer{
+    margin-left: 3em;
+    margin-right: 3em;
+  }
+}
+
+
+
